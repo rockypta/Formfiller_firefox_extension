@@ -1,0 +1,44 @@
+body {
+    font-family: sans-serif;
+    width: 300px;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h3 {
+    margin: 0;
+    text-align: center;
+}
+
+p {
+    margin: 0;
+}
+
+textarea {
+    width: 95%;
+    resize: vertical;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#status-message {
+    font-size: 0.9em;
+    color: #dc3545;
+    text-align: center;
+}
