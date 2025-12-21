@@ -35,8 +35,9 @@
                 } else if (type === "send") {
                     element.click();
                     interactedCount++;
-                    // Introduce a 3-second delay after clicking the element
-                    await new Promise(resolve => setTimeout(resolve, 3000));
+                } else if (type === "wait"){
+                    await new Promise(resolve => setTimeout(resolve, value));
+                    interactedCount++;
                 }
             }
 
