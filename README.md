@@ -23,20 +23,20 @@ The extension icon will now appear in your Firefox toolbar.
     {
       "requests": [
         {
-          "selector": "<CSS_SELECTOR_FOR_FIELD_1>",
-          "value": "<VALUE_FOR_FIELD_1>"
+          "type" : "selector"
+          "selector": "<CSS_SELECTOR_FOR_FIELD>",
+          "value": "<VALUE_FOR_FIELD>"
         },
         {
-          "selector": "<CSS_SELECTOR_FOR_FIELD_2>",
-          "value": "<VALUE_FOR_FIELD_2>"
+          "type": "send",
+          "selector": "<CSS_SELECTOR_FOR_FIELD>",
+        }
+        {
+          "type": "wait",
+          "value": "<VALUE_FOR_MILI_SECONDS_TO_WAIT>"
         }
       ]
     }
     ```
 
-    Replace `<CSS_SELECTOR_FOR_FIELD_*>` with a valid CSS selector for the form element (e.g., `#username`, `input[name="password"]`) and `<VALUE_FOR_FIELD_*>` with the data you want to enter.
-
-5.  Click the "Fill Form" button.
-6.  The extension will find the corresponding fields on the page and fill them with your specified values. A status message will indicate how many fields were successfully filled.
-# Formfiller_firefox_extension
-# Formfiller_firefox_extension
+5.  The extension will find the corresponding fields on the page and fill them with your specified values. A status message will indicate how many fields were successfully filled.
